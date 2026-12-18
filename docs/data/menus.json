@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "school": "南京河西外国语学校",
   "department": "中学部",
-  "updatedAt": "2026-12-15T14:46:26+00:00",
+  "updatedAt": "2026-12-18T08:24:46+00:00",
   "weeks": [
     {
       "id": "2026-09-01",
@@ -10087,6 +10087,677 @@
               {
                 "name": "菠菜汤",
                 "ingredients": "菠菜30g 鸡蛋30g"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21",
+      "label": "第17周",
+      "title": "南京河西外国语学校中学部2026-2027第一学期第17周食谱2026.12.21-12.25",
+      "start": "2026-12-21",
+      "end": "2026-12-25",
+      "source": "https://www.nhfls.com.cn/2026/1218/c88a4938/page.htm",
+      "publishedAt": "2026-12-18",
+      "days": [
+        {
+          "date": "2026-12-21",
+          "meals": {
+            "breakfast": [
+              {
+                "name": "鲜肉包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "青菜包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "紫薯卷",
+                "ingredients": "100g"
+              },
+              {
+                "name": "阳春面",
+                "ingredients": "100g"
+              },
+              {
+                "name": "玉米/蜜薯",
+                "ingredients": "100g"
+              },
+              {
+                "name": "五香蛋",
+                "ingredients": "60g"
+              },
+              {
+                "name": "香葱鸡蛋饼",
+                "ingredients": "100g"
+              },
+              {
+                "name": "红糖馒头",
+                "ingredients": "100g"
+              },
+              {
+                "name": "小米粥",
+                "ingredients": "200g"
+              },
+              {
+                "name": "鲜牛奶/酸奶",
+                "ingredients": "酸奶150g鲜奶240g"
+              }
+            ],
+            "lunch": [
+              {
+                "name": "土豆烧牛腩",
+                "ingredients": "土豆30g 牛肉110g"
+              },
+              {
+                "name": "番茄肉片",
+                "ingredients": "猪肉100g 金针菇30g"
+              },
+              {
+                "name": "葱爆大虾",
+                "ingredients": "虾肉100g 年糕30g 土豆5g"
+              },
+              {
+                "name": "青豆胡萝卜蒸鸡蛋",
+                "ingredients": "鸡蛋100g 青豆5g 胡萝卜5g"
+              },
+              {
+                "name": "干锅花菜",
+                "ingredients": "花菜100g 胡萝卜10g 红椒2g 肉片22g"
+              },
+              {
+                "name": "双椒炒包菜粉丝",
+                "ingredients": "青椒5g 红椒5g 包菜100g 粉丝10g"
+              },
+              {
+                "name": "红烧冬瓜",
+                "ingredients": "冬瓜110g"
+              },
+              {
+                "name": "咖喱牛肉面、臊子面",
+                "ingredients": "土豆20g 牛腩120g 肉丁110g 土豆10g 胡萝卜10g 面条150g"
+              },
+              {
+                "name": "菠菜汤",
+                "ingredients": "菠菜30g 鸡蛋30g"
+              }
+            ],
+            "dinner": [
+              {
+                "name": "酱汁排骨",
+                "ingredients": "排骨110g"
+              },
+              {
+                "name": "虫草花蒸鸡",
+                "ingredients": "鸡肉110g 虫草花1g"
+              },
+              {
+                "name": "雪花排条",
+                "ingredients": "排条110g"
+              },
+              {
+                "name": "葱炒鸡蛋",
+                "ingredients": "葱5g 鸡蛋60g"
+              },
+              {
+                "name": "土豆炒鸡丁",
+                "ingredients": "土豆60 胡萝卜50g 鸡肉60g"
+              },
+              {
+                "name": "豆果娃娃菜",
+                "ingredients": "豆果5g 娃娃菜100g"
+              },
+              {
+                "name": "孜然面筋丝",
+                "ingredients": "面筋100g 青椒10g"
+              },
+              {
+                "name": "肉松面包",
+                "ingredients": "110g",
+                "category": "pastry"
+              },
+              {
+                "name": "鱼香肉丝盖浇饭",
+                "ingredients": "笋丝100g 肉丝30g"
+              },
+              {
+                "name": "特色虾仁馄饨",
+                "ingredients": "馄饨125g"
+              },
+              {
+                "name": "萝卜肉丝汤",
+                "ingredients": "萝卜30g 肉丝30g"
+              }
+            ]
+          }
+        },
+        {
+          "date": "2026-12-22",
+          "meals": {
+            "breakfast": [
+              {
+                "name": "鲜肉包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "鲜蔬三鲜包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "南瓜饼",
+                "ingredients": "100g"
+              },
+              {
+                "name": "馄饨",
+                "ingredients": "100g"
+              },
+              {
+                "name": "玉米/南瓜",
+                "ingredients": "100g"
+              },
+              {
+                "name": "白水蛋",
+                "ingredients": "60g"
+              },
+              {
+                "name": "油条",
+                "ingredients": "100g"
+              },
+              {
+                "name": "紫薯馒头",
+                "ingredients": "100g"
+              },
+              {
+                "name": "黑米粥",
+                "ingredients": "200g"
+              },
+              {
+                "name": "鲜牛奶/酸奶",
+                "ingredients": "酸奶150g鲜奶240g"
+              }
+            ],
+            "lunch": [
+              {
+                "name": "熏鱼",
+                "ingredients": "鱼肉110g"
+              },
+              {
+                "name": "毛豆烧鸡",
+                "ingredients": "鸡肉120g毛豆30g"
+              },
+              {
+                "name": "红烧肉圆",
+                "ingredients": "肉沫110g"
+              },
+              {
+                "name": "葱烧烧豆腐",
+                "ingredients": "豆腐90g 肉沫30g"
+              },
+              {
+                "name": "青椒木耳炒肉丝",
+                "ingredients": "青椒90g 木耳5g 肉丝30g"
+              },
+              {
+                "name": "炒青菜",
+                "ingredients": "青菜110g"
+              },
+              {
+                "name": "红烧萝卜",
+                "ingredients": "萝卜110g"
+              },
+              {
+                "name": "咖喱牛肉面、臊子面",
+                "ingredients": "土豆20g 牛腩120g 肉丁110g 土豆10g 胡萝卜10g 面条150g"
+              },
+              {
+                "name": "西红柿猪肝汤",
+                "ingredients": "西红柿30g 猪肝30g"
+              }
+            ],
+            "dinner": [
+              {
+                "name": "黑椒牛仔骨",
+                "ingredients": "牛肉110g"
+              },
+              {
+                "name": "洋葱炒鸭柳",
+                "ingredients": "洋葱30g 鸭肉110g 青椒5g 红椒5g"
+              },
+              {
+                "name": "素鸡烧肉",
+                "ingredients": "素鸡30g 五花肉110g"
+              },
+              {
+                "name": "冬瓜毛豆炒肉沫",
+                "ingredients": "冬瓜100g 毛豆5g 肉沫30g"
+              },
+              {
+                "name": "茄子烧土豆",
+                "ingredients": "茄子60g 土豆60g 肉沫30g"
+              },
+              {
+                "name": "芹菜炒腐竹",
+                "ingredients": "芹菜90g 腐竹20g"
+              },
+              {
+                "name": "豉油油麦菜",
+                "ingredients": "油麦菜100g"
+              },
+              {
+                "name": "大肉包",
+                "ingredients": "110g",
+                "category": "pastry"
+              },
+              {
+                "name": "小炒肉盖浇饭",
+                "ingredients": "五花肉110g 洋葱30g"
+              },
+              {
+                "name": "老鸭粉丝汤",
+                "ingredients": "鸭胗30g鸭肝30g鸭心30g鸭肠30g"
+              },
+              {
+                "name": "榨菜肉丝菜秧汤",
+                "ingredients": "青菜30g 肉丝30g 榨菜10g"
+              }
+            ]
+          }
+        },
+        {
+          "date": "2026-12-23",
+          "meals": {
+            "breakfast": [
+              {
+                "name": "咖喱牛腩包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "豆沙包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "粉丝包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "荞麦馒头",
+                "ingredients": "100g"
+              },
+              {
+                "name": "阳春面",
+                "ingredients": "100g"
+              },
+              {
+                "name": "玉米/蜜薯",
+                "ingredients": "100g"
+              },
+              {
+                "name": "五香蛋",
+                "ingredients": "60g"
+              },
+              {
+                "name": "手抓饼",
+                "ingredients": "100g"
+              },
+              {
+                "name": "酸辣汤",
+                "ingredients": "200g"
+              },
+              {
+                "name": "鲜牛奶/酸奶",
+                "ingredients": "酸奶150g 鲜奶240g"
+              }
+            ],
+            "lunch": [
+              {
+                "name": "土豆烧鸭块",
+                "ingredients": "土豆30g 鸭肉110g"
+              },
+              {
+                "name": "咕咾肉",
+                "ingredients": "咕咾肉110g"
+              },
+              {
+                "name": "红烧猪手",
+                "ingredients": "猪手110g"
+              },
+              {
+                "name": "鱼香茄子",
+                "ingredients": "茄子100g 肉沫30g"
+              },
+              {
+                "name": "莴笋炒肉丝",
+                "ingredients": "莴笋100g 肉丝30g"
+              },
+              {
+                "name": "蜜汁南瓜",
+                "ingredients": "南瓜110g"
+              },
+              {
+                "name": "脆爽娃娃菜",
+                "ingredients": "娃娃菜100g"
+              },
+              {
+                "name": "新疆大盘鸡刀削面、干切牛肉刀削面",
+                "ingredients": "鸡肉150g 土豆30g 牛肉120g 刀削面180g"
+              },
+              {
+                "name": "冬瓜海带肉丝汤",
+                "ingredients": "冬瓜30g 肉丝30g 海带10g"
+              }
+            ],
+            "dinner": [
+              {
+                "name": "奥尔良鸡腿",
+                "ingredients": "鸡腿120g"
+              },
+              {
+                "name": "全家福",
+                "ingredients": "肉圆50g 鹌鹑蛋30g 方腿10g 木耳1g 白菜20g 猪肝10g"
+              },
+              {
+                "name": "糖醋鱼块",
+                "ingredients": "鱼肉110g"
+              },
+              {
+                "name": "黄瓜炒鸡蛋",
+                "ingredients": "黄瓜100g 鸡蛋60g"
+              },
+              {
+                "name": "豇豆炒肉沫",
+                "ingredients": "豇豆100g 肉末30g"
+              },
+              {
+                "name": "红椒炒绿豆芽",
+                "ingredients": "绿豆芽110g"
+              },
+              {
+                "name": "炒青菜",
+                "ingredients": "青菜100g"
+              },
+              {
+                "name": "葡式蛋挞",
+                "ingredients": "110g",
+                "category": "pastry"
+              },
+              {
+                "name": "三鲜虾仁炒饭",
+                "ingredients": "玉米粒20g 鸡蛋60g 虾仁60g 胡萝卜20g 木耳5g 鸡胸肉30g"
+              },
+              {
+                "name": "水饺",
+                "ingredients": "芹菜100g 猪肉60g"
+              },
+              {
+                "name": "菠菜汤",
+                "ingredients": "菠菜30g 鸡蛋30g"
+              }
+            ]
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "meals": {
+            "breakfast": [
+              {
+                "name": "鲜肉包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "青菜包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "菌菇三鲜包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "海苔包饭",
+                "ingredients": "100g"
+              },
+              {
+                "name": "青椒肉丝面",
+                "ingredients": "100g"
+              },
+              {
+                "name": "玉米/蜜薯",
+                "ingredients": "100g"
+              },
+              {
+                "name": "五香蛋",
+                "ingredients": "60g"
+              },
+              {
+                "name": "花卷/糖三角",
+                "ingredients": "100g"
+              },
+              {
+                "name": "红豆粥",
+                "ingredients": "200g"
+              },
+              {
+                "name": "鲜牛奶/酸奶",
+                "ingredients": "酸奶150g 鲜奶240g"
+              }
+            ],
+            "lunch": [
+              {
+                "name": "香酥鸭腿",
+                "ingredients": "鸭肉110g"
+              },
+              {
+                "name": "彩椒洋葱炒牛肉",
+                "ingredients": "牛肉110g 洋葱10g 彩椒10g"
+              },
+              {
+                "name": "年糕烧排骨",
+                "ingredients": "年糕30g 仔排110g"
+              },
+              {
+                "name": "蚂蚁上树",
+                "ingredients": "粉丝100g 肉沫30g"
+              },
+              {
+                "name": "西红柿炒鸡蛋",
+                "ingredients": "肉沫30g 鸡蛋90g"
+              },
+              {
+                "name": "彩椒炒藕丁",
+                "ingredients": "彩椒5g 藕110g"
+              },
+              {
+                "name": "蒜泥菠菜",
+                "ingredients": "菠菜110g"
+              },
+              {
+                "name": "新疆大盘鸡刀削面、干切牛肉刀削面",
+                "ingredients": "鸡肉150g 土豆30g 牛肉120g 刀削面180g"
+              },
+              {
+                "name": "裙带菜汤",
+                "ingredients": "裙带菜30g 鸡蛋30g"
+              }
+            ],
+            "dinner": [
+              {
+                "name": "咖喱大虾",
+                "ingredients": "虾肉110g"
+              },
+              {
+                "name": "脆腐焖仔鸡（新菜）",
+                "ingredients": "脆豆腐30g 鸡肉110g"
+              },
+              {
+                "name": "莲藕红烧肉",
+                "ingredients": "藕30g五花肉110g"
+              },
+              {
+                "name": "大煮干丝",
+                "ingredients": "干丝90g 方腿20g 猪肉30g 胡萝卜10g"
+              },
+              {
+                "name": "青椒涨蛋",
+                "ingredients": "青椒100g 鸡蛋60g"
+              },
+              {
+                "name": "酱油土豆丝",
+                "ingredients": "土豆110g"
+              },
+              {
+                "name": "蒜泥油麦菜",
+                "ingredients": "包菜110g"
+              },
+              {
+                "name": "火腿面包",
+                "ingredients": "110g",
+                "category": "pastry"
+              },
+              {
+                "name": "羊肉汤",
+                "ingredients": "羊肉110g 青蒜10g 粉丝120g"
+              },
+              {
+                "name": "辣子鸡丁盖浇饭",
+                "ingredients": "鸡肉110g 土豆30g"
+              },
+              {
+                "name": "平菇鸡蛋汤",
+                "ingredients": "平菇30g 鸡蛋30g"
+              }
+            ]
+          }
+        },
+        {
+          "date": "2026-12-25",
+          "meals": {
+            "breakfast": [
+              {
+                "name": "南瓜馒头",
+                "ingredients": "100g"
+              },
+              {
+                "name": "甜玉鲜肉包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "蒸饺",
+                "ingredients": "100g"
+              },
+              {
+                "name": "开花紫薯包",
+                "ingredients": "100g"
+              },
+              {
+                "name": "酱香饼",
+                "ingredients": "100g"
+              },
+              {
+                "name": "阳春面",
+                "ingredients": "60g"
+              },
+              {
+                "name": "玉米/蜜薯",
+                "ingredients": "100g"
+              },
+              {
+                "name": "五香蛋",
+                "ingredients": "100g"
+              },
+              {
+                "name": "燕麦粥",
+                "ingredients": "200g"
+              },
+              {
+                "name": "鲜牛奶/酸奶",
+                "ingredients": "酸奶150g 鲜奶240g"
+              }
+            ],
+            "lunch": [
+              {
+                "name": "茨菇烧肉",
+                "ingredients": "茨菇30g 五花肉110g"
+              },
+              {
+                "name": "香菇滑鸡",
+                "ingredients": "鸡肉120g 香菇30g"
+              },
+              {
+                "name": "剁椒龙利鱼",
+                "ingredients": "鱼肉110g"
+              },
+              {
+                "name": "洋葱木耳炒鸡蛋",
+                "ingredients": "洋葱90g 鸡蛋60g 木耳1g"
+              },
+              {
+                "name": "杏鲍菇炒肉丝",
+                "ingredients": "杏鲍菇100g 肉丝30g"
+              },
+              {
+                "name": "虎皮青椒",
+                "ingredients": "青椒110g"
+              },
+              {
+                "name": "木耳小白菜",
+                "ingredients": "小白菜110g 木耳1g"
+              },
+              {
+                "name": "新疆大盘鸡刀削面",
+                "ingredients": "鸡肉150g 土豆30g 刀削面180g"
+              },
+              {
+                "name": "菜秧肉丝汤",
+                "ingredients": "菜秧30g 肉丝30g"
+              }
+            ],
+            "dinner": [
+              {
+                "name": "京酱肉丝",
+                "ingredients": "京葱30g肉丝110g"
+              },
+              {
+                "name": "椒盐大排",
+                "ingredients": "猪肉110g"
+              },
+              {
+                "name": "鹌鹑蛋烧牛肉",
+                "ingredients": "鹌鹑蛋30g 牛腩110g"
+              },
+              {
+                "name": "蒜苗炒肉沫",
+                "ingredients": "蒜苗100g 肉沫30g"
+              },
+              {
+                "name": "韭菜炒鸡蛋",
+                "ingredients": "韭菜100g 鸡蛋60g"
+              },
+              {
+                "name": "干锅小豆芽",
+                "ingredients": "豆芽110g"
+              },
+              {
+                "name": "蒜泥青菜",
+                "ingredients": "青菜110g"
+              },
+              {
+                "name": "蔓越莓面包",
+                "ingredients": "110g",
+                "category": "pastry"
+              },
+              {
+                "name": "三鲜米线",
+                "ingredients": "菜秧30g 肉丝15g 肉片15g 方腿30g 木耳1g 鹌鹑蛋30g"
+              },
+              {
+                "name": "西红柿炒蛋盖浇饭",
+                "ingredients": "西红柿110g 60g"
+              },
+              {
+                "name": "紫菜蛋汤",
+                "ingredients": "紫菜30g 鸡蛋30g"
               }
             ]
           }
